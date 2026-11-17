@@ -4,7 +4,7 @@ IPA: [at͡sɛlbɒ]
 音声: [発話例](https://storage.capyschool.com/speech/amazon/neural/de-AT/cd9a15a805249164d513cadfee6e246956631693b979fbc9c5dfd530edd06032.mp3)
 ## 格変化
 | 格 | IPA(西部) | IPA(東部) | 正規表記 | 代替表記 | キリル文字表記 | 旧表記 | 旧代替表記 | 古表記 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 原形（主題） | *[at͡sɛlbɒ]* | [at͡selbɔ] | *Acelbo* | Acelbo | Ацэлбо | Acelbo | Acelbo | Ƌтʌєгр̈о |
 | 1格（主格） | *[at͡sɛlbœn]* | [at͡selbœn] | *Acelbewn* | Acelbewn | Ацэлбэўн | Acelbeŭn | Acelbewn | Ƌтсєгр̈єv́и |
 | 2格（属格） | *[at͡sɛlbœz]* | [at͡selbœz] | *Acelbews* | Acelbews | Ацэлбэўс | Acelbeŭs | Acelbews | Ƌтсєгр̈єv́ʌ |
